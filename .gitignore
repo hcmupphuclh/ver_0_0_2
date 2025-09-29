@@ -1,0 +1,16 @@
+/.venv
+/.vscode
+/app_fanout_stable.py
+/app_stable.py
+/app_stable_1.py
+/bitis.json
+/detail_core.py
+/exports
+/gracesaigon.json
+/juno.json
+/phase2_desc.py
+/phase3_variants.py
+/phase4_images.py
+/skecher.json
+/template_process.py
+/__pycache__
