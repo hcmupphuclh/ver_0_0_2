@@ -1,0 +1,226 @@
+[
+  {
+    "column": "Url",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Tên",
+    "context_root": "",
+    "mapping_type": "JMESPath",
+    "value": "title",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Mô tả",
+    "context_root": "",
+    "mapping_type": "JMESPath",
+    "value": "body_html",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Trích dẫn",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Hãng",
+    "context_root": "",
+    "mapping_type": "JMESPath",
+    "value": "vendor",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Loại sản phẩm",
+    "context_root": "",
+    "mapping_type": "JMESPath",
+    "value": "product_type",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Tag",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Hiển thị",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Thuộc tính 1",
+    "context_root": "",
+    "mapping_type": "Literal",
+    "value": "Màu",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Giá trị thuộc tính 1",
+    "context_root": "__fanout__:variants",
+    "mapping_type": "JMESPath",
+    "value": "option1",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Thuộc tính 2",
+    "context_root": "",
+    "mapping_type": "Literal",
+    "value": "Size",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Giá trị thuộc tính 2",
+    "context_root": "__fanout__:variants",
+    "mapping_type": "JMESPath",
+    "value": "option2",
+    "data_type": "Size"
+  },
+  {
+    "column": "Thuộc tính 3",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Giá trị thuộc tính 3",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Mã phiên bản sản phẩm",
+    "context_root": "__fanout__:variants",
+    "mapping_type": "JMESPath",
+    "value": "sku",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Khối lượng",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Quản lý tồn kho",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Số lượng tồn kho",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Đặt hàng khi hết hàng",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Giá",
+    "context_root": "__fanout__:variants",
+    "mapping_type": "JMESPath",
+    "value": "price",
+    "data_type": "Price"
+  },
+  {
+    "column": "Giá so sánh",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Có giao hàng không?",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Variant Taxable",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Barcode",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Link hình",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "images[].src",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Mô tả hình",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "SEO Title",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "SEO Description",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Danh mục",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Danh mục EN",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Ảnh biến thể",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  },
+  {
+    "column": "Không áp dụng khuyến mãi",
+    "context_root": "",
+    "mapping_type": "Ignore",
+    "value": "",
+    "data_type": "Auto"
+  }
+]
